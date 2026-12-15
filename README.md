@@ -1,0 +1,2 @@
+# pydantic
+learning pydantic
